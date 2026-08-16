@@ -1,0 +1,40 @@
+<div class="pagina">
+ <div class="calculator">
+
+  <input
+    type="text"
+    id="display"
+    [value]="display"
+    disabled
+  >
+
+  <div class="box-buttons">
+
+    <button class="operadora" (click)="backspace()">⌫</button>
+    <button class="operadora" (click)="clearDisplay()">C</button>
+    <button class="operadora" (click)="insertToDisplay('%')">%</button>
+    <button class="operador" (click)="insertToDisplay('/')">/</button>
+
+    <button class="numero" (click)="insertToDisplay('7')">7</button>
+    <button class="numero" (click)="insertToDisplay('8')">8</button>
+    <button class="numero" (click)="insertToDisplay('9')">9</button>
+    <button class="operador" (click)="insertToDisplay('*')">*</button>
+
+    <button class="numero" (click)="insertToDisplay('4')">4</button>
+    <button class="numero" (click)="insertToDisplay('5')">5</button>
+    <button class="numero" (click)="insertToDisplay('6')">6</button>
+    <button class="operador" (click)="insertToDisplay('-')">-</button>
+
+    <button class="numero" (click)="insertToDisplay('1')">1</button>
+    <button class="numero" (click)="insertToDisplay('2')">2</button>
+    <button class="numero" (click)="insertToDisplay('3')">3</button>
+    <button class="operador" (click)="insertToDisplay('+')">+</button>
+
+    <button class="numero" (click)="insertToDisplay('+/-')">+/-</button>
+    <button class="numero" (click)="insertToDisplay('0')">0</button>
+    <button class="numero" (click)="insertToDisplay('.')">.</button>
+    <button class="operador" (click)="calculate()">=</button>
+
+  </div>
+
+</div>
