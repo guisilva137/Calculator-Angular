@@ -1,59 +1,129 @@
-# Calculadora
+# 🧮 Calculadora estilo iPhone — Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.1.3.
+Uma calculadora desenvolvida em **Angular**, inspirada na interface e no design da calculadora do iPhone.
 
-## Development server
+O projeto foi desenvolvido com o objetivo de praticar conceitos de **Angular, TypeScript, HTML e CSS**, trabalhando com componentes, eventos e manipulação dos valores exibidos na calculadora.
 
-To start a local development server, run:
+## 🚀 Tecnologias utilizadas
 
-```bash
-ng serve
+* Angular
+* TypeScript
+* HTML5
+* CSS3
+* Node.js
+* npm
+
+## 📱 Sobre o projeto
+
+A aplicação possui uma interface inspirada na calculadora do iPhone, com botões para:
+
+* Números de 0 a 9
+* Operações matemáticas
+* Adição (`+`)
+* Subtração (`-`)
+* Multiplicação (`×`)
+* Divisão (`÷`)
+* Porcentagem (`%`)
+* Limpar o display
+* Apagar o último valor
+* Calcular o resultado (`=`)
+
+## 📂 Estrutura principal
+
+O código da calculadora está organizado dentro do componente **Interface Geral**.
+
+### Interface Geral
+
+O componente **Interface Geral** é responsável pela lógica e pela interface principal da calculadora.
+
+Nele estão as funções responsáveis por:
+
+* Inserir números e operadores no display;
+* Limpar todos os valores da calculadora;
+* Apagar o último valor inserido;
+* Realizar os cálculos;
+* Atualizar o resultado exibido na tela.
+
+A estrutura do componente utiliza os arquivos do Angular para separar a aplicação:
+
+```text
+interface-geral/
+├── interface-geral.ts
+├── interface-geral.html
+└── interface-geral.css
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### `interface-geral.ts`
 
-## Code scaffolding
+Responsável pela **lógica da calculadora**, contendo as funções utilizadas pelos botões e pelo cálculo das operações.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### `interface-geral.html`
 
-```bash
-ng generate component component-name
+Responsável pela **estrutura da interface**, contendo o display e os botões da calculadora.
+
+### `interface-geral.css`
+
+Responsável pela **estilização da calculadora**, incluindo:
+
+* Cores;
+* Tamanho dos elementos;
+* Formato dos botões;
+* Espaçamentos;
+* Display;
+* Layout geral da calculadora.
+
+## ▶️ Como executar o projeto
+
+### 1. Abra o projeto no VS Code
+
+Abra a pasta do projeto Angular no **Visual Studio Code**.
+
+### 2. Abra o terminal
+
+No VS Code, abra o terminal utilizando:
+
+```text
+Ctrl + `
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Você também pode acessar pelo menu:
+
+**Terminal → New Terminal**
+
+### 3. Utilize o Bash
+
+No terminal, selecione o **Git Bash** como terminal, caso ele ainda não esteja selecionado.
+
+### 4. Execute o projeto
+
+No terminal, digite:
 
 ```bash
-ng generate --help
+npm run start
 ```
 
-## Building
+Aguarde o Angular iniciar o servidor de desenvolvimento.
 
-To build the project run:
+### 5. Acesse no navegador
 
-```bash
-ng build
+Depois que o projeto iniciar, o terminal irá mostrar o endereço **localhost**.
+
+Normalmente será algo parecido com:
+
+```text
+http://localhost:4200/
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Copie o endereço apresentado no terminal e cole no navegador.
 
-## Running unit tests
+> **Observação:** a porta pode ser diferente dependendo da configuração do projeto. Sempre utilize o endereço que aparecer no seu terminal.
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## 🎯 Objetivo do projeto
 
-```bash
-ng test
-```
+Este projeto foi desenvolvido como uma prática de desenvolvimento utilizando **Angular e TypeScript**, colocando em prática conceitos de componentes, eventos, funções, estilização e organização de um projeto frontend.
 
-## Running end-to-end tests
+## 👨‍💻 Autor
 
-For end-to-end (e2e) testing, run:
+**Guilherme da Silva Costa**
 
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Projeto desenvolvido para estudos e prática de desenvolvimento web com Angular.
